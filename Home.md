@@ -14,3 +14,6 @@ in den entsprechenden Verzeichnis abgespeichert.
 
 Das Programm selbst ist mit Borland Delphi 7 - Personaledition erstellt wurden und benötigt keine Laufzeitbibilotheken  
 oder ActiveX-Steuerelemente.
+
+Weitere Informationen:  
+* [[Installation]]
