@@ -23,5 +23,6 @@ Weitere Informationen:
 * [[Status erfassen]]
 * [[Änderungen erfassen]]
 * [[Systemvorraussetzungen]]
+* [[Versionsinfo]]
 * [[Nutzungsbestimmungen]]
 
