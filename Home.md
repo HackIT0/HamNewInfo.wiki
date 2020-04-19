@@ -17,3 +17,11 @@ oder ActiveX-Steuerelemente.
 
 Weitere Informationen:  
 * [[Installation]]
+* [[Funktionsweise]]
+* [[HamNewInfo.ini]]
+* [[Installation]]
+* [[Status erfassen]]
+* [[Änderungen erfassen]]
+* [[Systemvorraussetzungen]]
+* [[Nutzungsbestimmungen]]
+
